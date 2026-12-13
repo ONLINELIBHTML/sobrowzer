@@ -17,7 +17,7 @@ android {
             version "3.11"
             pip {
                 install "pyelftools"
-            //    install "capstone"
+                install "capstone"
             }
         }
     }
